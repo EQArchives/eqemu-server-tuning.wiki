@@ -10,6 +10,14 @@ Use the `level` command and provide the desired level.
 #level 51
 ```
 
+## Set Character Experience
+I am still learning how to do this efficiently, but there is an upper cap on how much experience you can provide at one time.  I think the max value is something on the order of `99 999 999`, but you'll have to experiment after referencing the experience chart in the docs at https://docs.eqemu.io/server/player/experience-by-level/ .
+
+```
+#setexp 99999999
+```
+The system I have found to work for me is to get the percentage into the level from the player, and then set myself to that level and bump up my own experience until I have a count of how many times I need to run a button with a macro using the command shown above.
+
 ## Configure Skills
 The EQEMU docs provide a [full skill id list](https://docs.eqemu.io/server/player/skills/) that you can reference, however it can also be looked up interactively in-game. If you plan to configure more than one character, it is generally faster to create button macros that run these commands 4 or 5 at a time so you can reuse settings you have to type frequently.
 
