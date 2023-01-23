@@ -11,7 +11,8 @@ Use the `level` command and provide the desired level.
 ```
 
 ## Configure Skills
-The EQEMU docs provide a [full skill id list](https://docs.eqemu.io/server/player/skills/) that you can reference, however it can also be looked up interactively in-game.
+The EQEMU docs provide a [full skill id list](https://docs.eqemu.io/server/player/skills/) that you can reference, however it can also be looked up interactively in-game. If you plan to configure more than one character, it is generally faster to create button macros that run these commands 4 or 5 at a time so you can reuse settings you have to type frequently.
+
 ### Quick Max
 If you just want to quickly max a character's skills for testing, you can use the `#maxskills` command.
 ```
@@ -49,3 +50,12 @@ Then you scribe the spell using the **spell id** (not the item id of the scroll)
 #scribespell 9
 ```
 Also note that there are often multiple versions of a spell if they were updated over the years and your server's database supports it.  Generally the lower id's appeared first in the historical timeline, so if you are on a server in the classic era (Original, Kunark, Velious), you want to pick the lowest id of the spell.
+
+## Configure Languages
+Languages are also set by id according to the following reference: https://docs.eqemu.io/server/player/languages/
+
+You can set a target player's language using the `#setlanguage` command:
+```
+#setlanguage 0 100
+```
+This command takes two arguments - the first value is the **language id**, and the second value is the s**kill level** desired.
