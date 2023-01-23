@@ -39,7 +39,9 @@ There is no easy way to exclude out-of-era spells without likely additional data
 ```
 The `#scribespells` command takes as its arguments the **max** and **min** levels for which you wish to scribe spells of a target.
 
-Since there are literally thousands of spells in the game, there is no reference in the docs.  You should instead [use your server's database](https://eqarchives.com/peqphpeditor/index.php?editor=spells) or look them up interactively in-game.  To scribe individual spells, you have to first look up their **spell id**.  Please note that these id's are different from the **item id** that pertains to the spell scroll that a player would use to scribe the spell into their spell book.
+Since there are literally thousands of spells in the game, there is no reference in the docs.  You should instead [use your server's database](https://eqarchives.com/peqphpeditor/index.php?editor=spells) and search by spell name, or look them up interactively in-game.
+
+To scribe individual spells, you have to first look up their **spell id**.  Please note that these id's are different from the **item id** that pertains to the spell scroll that a player would use to scribe the spell into their spell book.
 
 To scribe a spell, you first lookup the spell id:
 ```
@@ -59,3 +61,27 @@ You can set a target player's language using the `#setlanguage` command:
 #setlanguage 0 100
 ```
 This command takes two arguments - the first value is the **language id**, and the second value is the s**kill level** desired.
+
+## Items
+Similar to maxxing skills, there is also a convenient macro command that will set up a character with best-in-slot items if your intent is just to test something.
+
+Target the character and use the `#gearup` command.  This will usually give you a follow-up menu option in the chat window to select an expansion of BIS items from the expansions that are currently permitted on the server.
+```
+#gearup
+```
+
+To summon items individually, you can summon an item to the GM's mouse cursor, or the target player's mouse cursor.
+
+### Summon Item
+The `#summonitem` command will summon an item with the provided item id to the GM character's mouse cursor.  This is often useful if you need to summon items and put them in a bag, or verify what you are summoning and are concerned about typo'ing item id's.
+```
+#summonitem 2300
+```
+The following command summons Journeyman Boots (id: 2300) to the GM's mouse cursor.
+
+### Give Item
+The alternative that will put an item on a target player's cursor is the `#giveitem` command.  In the ROF2 client, you can place a large queue of items in the character's cursor.  I have not tested whether there is an upper limit.  These will come off the character's cursor in the reverse order they were put on (FILO - First in, last out).
+```
+#giveitem 2300
+```
+The following command places Journeyman Boots (id: 2300) on the target character's cursor.
