@@ -86,7 +86,7 @@ The alternative that will put an item on a target player's cursor is the `#givei
 ```
 The following command places Journeyman Boots (id: 2300) on the target character's cursor.
 
-## Remove Item
+### Remove Item
 Sometimes you typo when typing the hundredth `#giveitem` command (or you have to pry an item from a player's hand - maybe they ninja looted?). If you need to remove an item, you can use the `#removeitem` or `#nukeitem` command:
 ```
 #removeitem 2300
