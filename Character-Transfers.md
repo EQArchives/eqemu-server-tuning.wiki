@@ -31,9 +31,21 @@ This will return a list of matching skills if any.
 ```
 This sets skill with id "0" to a value of "200".
 
-## Scribe Spells
+## Scribing Spells
 There is no easy way to exclude out-of-era spells without likely additional database / code exclusions, however you can scribe all spells in a certain level range, and then manually scribe spells as well.  This has generally worked well when transferring over L50+ characters.
 ```
 #scribespells 50 1
 ```
 The `#scribespells` command takes as its arguments the **max** and **min** levels for which you wish to scribe spells of a target.
+
+To scribe individual spells, you have to first look up their **spell id**.  Please note that these id's are different from the **item id** that pertains to the spell scroll that a player would use to scribe the spell into their spell book.
+
+To scribe a spell, you first lookup the spell id:
+```
+#findspell Superior Healing
+```
+Then you scribe the spell using the **spell id** (not the item id of the scroll):
+```
+#scribespell 9
+```
+Also note that there are often multiple versions of a spell if they were updated over the years and your server's database supports it.  Generally the lower id's appeared first in the historical timeline, so if you are on a server in the classic era (Original, Kunark, Velious), you want to pick the lowest id of the spell.
