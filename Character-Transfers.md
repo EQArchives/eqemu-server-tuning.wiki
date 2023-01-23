@@ -63,6 +63,18 @@ You can set a target player's language using the `#setlanguage` command:
 This command takes two arguments - the first value is the **language id**, and the second value is the s**kill level** desired.
 
 ## Items
+
+### Find Item
+
+Usually when transferring characters, you'll ask them for a copy of their `/outputfile inventory` dump from the other server.  This file will contain a listing by inventory slot and item id of all of their gear (worn, inventory, bank, and shared).  If you have this, you don't need to do any item id lookups.  
+
+If you need to do an item id lookup, use the `#finditem` command.
+```
+#finditem Journeyman Boots
+```
+This command should return a list of options in your chat window that match the search terms.  In this case, you are looking for the item id matching "2300".
+
+### Quick Gear Up
 Similar to maxxing skills, there is also a convenient macro command that will set up a character with best-in-slot items if your intent is just to test something.
 
 Target the character and use the `#gearup` command.  This will usually give you a follow-up menu option in the chat window to select an expansion of BIS items from the expansions that are currently permitted on the server.
